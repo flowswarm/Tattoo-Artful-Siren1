@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-gothic: "UnifrakturMaguntia", serif;
+  --font-script: "Cormorant Garamond", serif;
+  
+  --color-brand-red: #D41D1D;
+  --color-brand-black: #0A0A0A;
+  --color-brand-cream: #E4E3E0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap');
+
+body {
+  background-color: var(--color-brand-black);
+  color: white;
+  font-family: var(--font-sans);
+}
+
+.gothic-text {
+  font-family: var(--font-gothic);
+}
+
+.script-text {
+  font-family: var(--font-script);
+  font-style: italic;
+}
+
+.arched-card {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+}
+
+.oval-mask {
+  clip-path: ellipse(40% 50% at 50% 50%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D41D1D;
+}
